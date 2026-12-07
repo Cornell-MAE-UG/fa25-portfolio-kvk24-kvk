@@ -6,7 +6,7 @@ technologies: [MATLAB]
 ---
 
 ## Overview
-For our MAE 3260 (System Dynamics) final project, *No Hands On Deck*, my group (Sofia Savoia, Henry Ainscough, Kayla Palumbo and I) studied how a robotic sailboat can steer itself. An autonomous sailboat can gather ocean data for months on wind power alone, but with no one at the helm its heading drifts: the sail pushes the bow toward the wind (weather helm), waves knock it around, and nothing corrects it.
+For our MAE 3260 (System Dynamics) final project, my group (Sofia Savoia, Henry Ainscough, Kayla Palumbo and I) studied how a sailboat can steer itself. An autonomous sailboat can gather ocean data for months on wind power alone, but with no one at the helm its heading drifts: the sail pushes the bow toward the wind (weather helm), waves knock it around, and nothing corrects it.
 
 We started from the published nonlinear model of the Vaimos sailboat robot (Clement, 2013). Holding boat speed constant and assuming small angles, we reduced its yaw equation to a first-order Nomoto steering model, G(s) = K / (s(Ts + 1)), with T ≈ 0.167 s and K ≈ 0.29 1/s. Sharing one model let each of us study a different part of the same boat:
 
