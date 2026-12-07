@@ -28,3 +28,9 @@ I then put the vane in the steering loop with a linkage ratio of 1.2 (the same a
 - **Passive control can match active control.** The vane's dynamics (3 to 15 rad/s) are much faster than the boat's dominant closed-loop pole (0.37 rad/s), so the boat barely notices them and the vane behaves like an almost ideal proportional gain, with no power use and no electronics to fail.
 - **A windvane has real trade-offs.** With no integral action it shows the same 4.5° weather-helm offset as proportional control. It holds a fixed angle to the wind rather than a compass heading, so a wind shift changes the boat's course. In very light wind, the vane's moment can drop below pivot friction and it stops steering.
 - **Damping has to work across the whole operating range.** Damping that suits strong wind overdamps the vane in light air, so the choice is a compromise, checked against the boat's slower dynamics.
+
+## Full Report
+{% assign report = "/assets/MAE 3260 Final Group Work_ Exploring a System of Interest 2.pdf" | relative_url | replace: " ", "%20" %}
+<iframe src="{{ report }}" width="100%" height="800px" style="border: none;"></iframe>
+
+[Open or download the full report (PDF)]({{ report }})
