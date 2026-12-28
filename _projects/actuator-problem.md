@@ -2,30 +2,23 @@
 layout: project
 title: Actuator and Bar Sketch 
 description: Class project with Sketch 
-technologies: [N/A]
+technologies: [Static analysis, mechanism design]
 image: /assets/images/actuator-sketch.png
 ---
 
+## Overview
+For Statics and Mechanics of Solids, I designed a three-pin mechanism that lifts as much weight as possible within a 150 cm × 50 cm space. It uses one linear actuator from a supplier catalog and one rigid rod. The actuator's length is the only thing that moves, so the mechanism has a single degree of freedom.
 
-As part of a class project, I was asked to design a toggle-type actuator mechanism within a 150 cm × 50 cm design space, using given actuator specifications. I first chose ground pin locations and a rod length to create the mechanism layout. Then, I calculated the actuator length, stroke, and angles formed by the linkage. Using force balance equations with the actuator’s maximum load, I determined the pickup load to be about 51.15 kN. Finally, I found that the maximum pickup height was limited to 217.4 mm, with smaller strokes giving proportionally smaller loads and heights.
+## Approach
+I placed the two ground pins 100 cm apart and joined a 70 cm rod to the actuator at the lifting point. At full stroke, the lifting point would rise to 592 mm, above the 500 mm limit, so the height of the space set the design rather than the actuator's reach. I found the geometry at the 500 mm limit, then used the method of joints at the lifting point to solve for the rod force and the load.
 
-For the second assignment:
+## Results
+- **Lifting capacity:** 51.15 kN at full height, from an actuator rated at 35.8 kN
+- **Force in the rod:** 36.5 kN in compression
+- **Stroke used:** 310.5 mm of the 457.4 mm available
 
-Step 1: 
-a)	The problem objective is to design a 3-pin lifting system in a given two-dimensional surface with height of 50 cm and width of 150 cm to carry the maximum weight in the given height and selecting one actuator from the given catalog.  The constraints are the give 2-D space (50cmx150cm), 3-pin mechanism (two pins connected to ground and one pin connects the actuator to a rigid rod). It is a Two-Dimensional problem with two degrees of freedom.
+## Key Takeaway
+The actuator and rod share the load, so the mechanism can hold more than the actuator's own rating. The limit on height came from the space, not the actuator.
 
-b)	 “Method of Joints” was used to analyze the 3-pin lifting system, 
-ΣFx = 0 and ΣFy = 0
-The equilibrium equation was developed for the joint at the top where actuator connects to rod ( Joint C , see graph below). Geometry and the force in the actuator is known, therefore the force in the rod the Weight could be determined.
-
-c) Please see PDF
-
-Step 2: 
-Please see PDF
-
-This is how I solved the problem from the first and second assignment:
-
+## Full Solution
 <iframe src="{{ "/assets/Portfolio-Sketch-2.pdf" | relative_url }}#view=FitH" title="Actuator and bar solution" width="100%" height="800px" style="border: 1px solid #d5d9e0;"></iframe>
-
-
-
