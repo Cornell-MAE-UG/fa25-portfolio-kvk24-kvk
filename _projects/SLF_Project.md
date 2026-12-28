@@ -2,9 +2,34 @@
 layout: project
 title: Spotted Lanternfly Project 
 description: Ongoing Mechanical Design Project 
-technologies: [N/A]
+technologies: [Fusion, 3D printing, PhyPhox]
 image: /assets/images/SFL.jpeg
 ---
+
+<style>
+/* Picture, image and table layout for this page */
+.project-image { float: right; margin: 10px 0 20px 25px; }
+.wide { width: min(900px, calc(100vw - 48px)); margin: 20px 0 28px 50%; transform: translateX(-50%); }
+.photo { display: block; width: 100%; height: auto; margin: 16px 0; padding: 8px; background: #fff; border: 1px solid #d5d9e0; border-radius: 8px; }
+.photo-row { display: flex; gap: 18px; align-items: flex-start; }
+.photo-row figure { flex: 1 1 0; min-width: 0; margin: 0; }
+.photo-row img { display: block; width: 100%; height: auto; border: 1px solid #d5d9e0; border-radius: 8px; }
+.photo-row figcaption { margin-top: 8px; font-size: 0.9rem; text-align: center; }
+.table-wrap { overflow-x: auto; border: 1px solid #d5d9e0; border-radius: 8px; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 0.875rem; line-height: 1.45; }
+.table-wrap th { padding: 10px 12px; background: #14274e; color: #fff; text-align: left; vertical-align: bottom; }
+.table-wrap td { padding: 9px 12px; border-top: 1px solid #e3e6ec; vertical-align: top; }
+.table-wrap tr:nth-child(odd) td { background: #f6f7fa; }
+.table-wrap.parts table { min-width: 760px; }
+.table-wrap.parts td:first-child { font-weight: 600; }
+.table-wrap.parts th:nth-child(2) { width: 30%; }
+.table-wrap.parts th:last-child, .table-wrap.parts td:last-child { text-align: right; white-space: nowrap; }
+@media (max-width: 640px) {
+  .photo-row { flex-direction: column; }
+  .photo-row figure { flex: none !important; width: 100%; }
+}
+</style>
+
 
 The project is an engineering design challenge where the team acts hired by vineyard and agricultural partners to solve a real farming problem: spotted lanternflies damaging grape crops. Current control methods rely heavily on pesticides, which can contaminate grapes and reduce harvest quality, while washing harvested grapes is impractical because many are crushed during mechanical harvesting 
 
@@ -127,7 +152,8 @@ Affects device size and placement.
 
 <h2>Components List</h2>
 
-<table border="1" cellpadding="8" cellspacing="0">
+<div class="table-wrap">
+<table>
 <tr>
 <th>Component + Specs</th>
 <th>McMaster Code</th>
@@ -176,6 +202,7 @@ Affects device size and placement.
 <td>Used a dremel for the hole and shaped using sandpaper</td>
 </tr>
 </table>
+</div>
 
 ---
 
@@ -214,11 +241,12 @@ Affects device size and placement.
 <p><strong>Overall Function:</strong> The device converts rotational motion from the motor into periodic vertical impacts, producing oscillatory motion in the tube.</p>
 
 ## Assembly Steps
-<img width="563" height="676" alt="Image" src="https://github.com/user-attachments/assets/e87fa83f-14d0-45db-b9fa-3697036cd974" />
+<img class="photo" alt="Assembly steps, part 1 of 3" src="https://github.com/user-attachments/assets/e87fa83f-14d0-45db-b9fa-3697036cd974" />
 
-<img width="556" height="701" alt="Image" src="https://github.com/user-attachments/assets/f2fdcd62-7dab-4a37-b1e1-e191b74d1e30" />
+<img class="photo" alt="Assembly steps, part 2 of 3" src="https://github.com/user-attachments/assets/f2fdcd62-7dab-4a37-b1e1-e191b74d1e30" />
 
-<img width="559" height="460" alt="Image" src="https://github.com/user-attachments/assets/ed6c0e05-09ae-4866-b640-2a17045a1efc" />
+<img class="photo" alt="Assembly steps, part 3 of 3" src="https://github.com/user-attachments/assets/ed6c0e05-09ae-4866-b640-2a17045a1efc" />
+
 ---
 
 <h2>Success Criteria</h2>
@@ -341,11 +369,11 @@ The pole functions as the primary method of attracting spotted lanternflies, as 
 </p>
 
 <p><strong>Sketch Book Design:</strong></p>
-<img width="390" height="527" alt="Image" src="https://github.com/user-attachments/assets/8df04749-ed0b-4eed-95b5-19ec3366a3fa" />
-
-<img width="436" height="543" alt="Image" src="https://github.com/user-attachments/assets/e1a31c5e-1622-4480-ad7c-215b5f8dbb23" />
-
-<img width="466" height="523" alt="Image" src="https://github.com/user-attachments/assets/c5f41d85-80dd-4804-9219-a3a5f471ca49" />
+<div class="wide photo-row">
+<figure style="flex-grow: 0.74;"><a href="https://github.com/user-attachments/assets/8df04749-ed0b-4eed-95b5-19ec3366a3fa" target="_blank" rel="noopener"><img alt="Sketch of the zapping mechanism" src="https://github.com/user-attachments/assets/8df04749-ed0b-4eed-95b5-19ec3366a3fa" /></a></figure>
+<figure style="flex-grow: 0.803;"><a href="https://github.com/user-attachments/assets/e1a31c5e-1622-4480-ad7c-215b5f8dbb23" target="_blank" rel="noopener"><img alt="Sketch of the full assembly without wires" src="https://github.com/user-attachments/assets/e1a31c5e-1622-4480-ad7c-215b5f8dbb23" /></a></figure>
+<figure style="flex-grow: 0.891;"><a href="https://github.com/user-attachments/assets/c5f41d85-80dd-4804-9219-a3a5f471ca49" target="_blank" rel="noopener"><img alt="Sketch of the base with dimensions" src="https://github.com/user-attachments/assets/c5f41d85-80dd-4804-9219-a3a5f471ca49" /></a></figure>
+</div>
 
 # Milestone 3: Client Report
 
@@ -405,11 +433,10 @@ Because the system requires minimal setup and maintenance, it can be used withou
 
 <h2>Final Prototype Design</h2>
 
-<p><strong>Fig. 1:</strong> Overall picture of final design</p>
-<img width="289" height="688" alt="Screenshot 2026-05-05 at 9 12 26 PM" src="https://github.com/user-attachments/assets/4d6aa818-cdb2-4d23-a7d0-4f75f3d6506c" />
-
-<p><strong>Fig. 2:</strong> Sketch of design</p>
-<img width="607" height="686" alt="Screenshot 2026-05-05 at 9 12 17 PM" src="https://github.com/user-attachments/assets/a889a78b-374d-4a7b-97c7-0ed8cf361092" />
+<div class="wide photo-row">
+<figure style="flex-grow: 0.42;"><img alt="Final prototype on a table" src="https://github.com/user-attachments/assets/4d6aa818-cdb2-4d23-a7d0-4f75f3d6506c" /><figcaption><strong>Fig. 1:</strong> Overall picture of final design</figcaption></figure>
+<figure style="flex-grow: 0.885;"><img alt="Cross-section sketch of the design" src="https://github.com/user-attachments/assets/a889a78b-374d-4a7b-97c7-0ed8cf361092" /><figcaption><strong>Fig. 2:</strong> Sketch of design</figcaption></figure>
+</div>
 
 
 <h2>Conclusion and Recommendation</h2>
@@ -492,7 +519,8 @@ We also received guidance on optimizing the zapping mechanism, specifically the 
 </p>
 
 <h2>Bill of Materials</h2>
-<table border="1" cellpadding="8" cellspacing="0">
+<div class="wide table-wrap parts">
+<table>
 <tr>
 <th>Part</th>
 <th>Specs</th>
@@ -674,12 +702,14 @@ We also received guidance on optimizing the zapping mechanism, specifically the 
 </tr>
 
 </table>
+</div>
 
 <p><strong>Total Cost:</strong> $175.50</p>
 
 <h2>Components List</h2>
 
-<table border="1" cellpadding="8" cellspacing="0">
+<div class="wide table-wrap parts">
+<table>
 <tr>
 <th>Part</th>
 <th>Specs</th>
@@ -762,5 +792,6 @@ We also received guidance on optimizing the zapping mechanism, specifically the 
 </tr>
 
 </table>
+</div>
 
 <p><strong>Total Cost:</strong> $76.35</p>
