@@ -3,7 +3,14 @@ layout: project
 title: System Dynamics
 description: Autonomous sailboat steering (MAE 3260 group project)
 technologies: [MATLAB]
+image: /assets/images/maxresdefault 1.jpg
+imagealt: Autonomous sailboat with bright green sails on a lake
 ---
+
+<style>
+/* Line the picture up with the Overview heading */
+.project-image { margin: 8px 25px 15px 0; }
+</style>
 
 ## Overview
 For our MAE 3260 (System Dynamics) final project, my group (Sofia Savoia, Henry Ainscough, Kayla Palumbo and I) studied how a sailboat can steer itself. An autonomous sailboat can gather ocean data for months on wind power alone, but with no one at the helm its heading drifts: the sail pushes the bow toward the wind (weather helm), waves knock it around, and nothing corrects it.
