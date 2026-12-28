@@ -16,6 +16,10 @@ $text-color: #333;
   $primary-color: #925959;
   $background-color: #f6f1e0;
   $text-color: #1e0101;
+} @else if $color_scheme == 'navy' {
+  $primary-color: #14274e;
+  $background-color: #ffffff;
+  $text-color: #222831;
 }
 
 
@@ -35,6 +39,15 @@ body {
   color: $text-color;
   margin: 0;
   padding: 0;
+}
+
+// Links follow the theme color
+main a {
+  color: $primary-color;
+}
+
+main a:hover {
+  color: $text-color;
 }
 
 header, footer {
@@ -188,7 +201,7 @@ footer {
 .back-arrow {
   display: inline-block;
   font-size: 1.1em;
-  color: #686d85; 
+  color: $primary-color;
   text-decoration: none;
   margin-bottom: 1em;
   font-weight: bold;
@@ -196,7 +209,7 @@ footer {
 }
 
 .back-arrow:hover {
-  color: #3a3f58; 
+  color: $text-color;
   transform: translateX(-4px);
 }
 
