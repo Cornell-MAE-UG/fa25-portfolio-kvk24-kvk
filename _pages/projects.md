@@ -14,7 +14,7 @@ permalink: /projects/
       {% if slug == name %}
       <div class="gallery-item">
         <a href="{{ project.url | relative_url }}">
-          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
+          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}"{% if project.image_position %} style="object-position: {{ project.image_position }};"{% endif %} />
           <p>{{ project.title}}</p>
         </a>
       </div>
@@ -26,7 +26,7 @@ permalink: /projects/
       {% unless project_order contains slug %}
       <div class="gallery-item">
         <a href="{{ project.url | relative_url }}">
-          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
+          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}"{% if project.image_position %} style="object-position: {{ project.image_position }};"{% endif %} />
           <p>{{ project.title}}</p>
         </a>
       </div>
