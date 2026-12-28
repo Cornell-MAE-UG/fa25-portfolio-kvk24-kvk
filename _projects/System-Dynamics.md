@@ -8,8 +8,8 @@ imagealt: Autonomous sailboat with bright green sails on a lake
 ---
 
 <style>
-/* Line the picture up with the Overview heading */
-.project-image { margin: 8px 25px 15px 0; }
+/* Show the project picture on the right on this page */
+.project-image { float: right; margin: 10px 0 20px 25px; }
 </style>
 
 ## Overview
