@@ -6,6 +6,11 @@ technologies: [Static analysis, mechanism design]
 image: /assets/images/actuator-sketch.png
 ---
 
+<style>
+/* Show the project picture on the right on this page */
+.project-image { float: right; margin: 10px 0 20px 25px; }
+</style>
+
 ## Overview
 For Statics and Mechanics of Solids, I designed a three-pin mechanism that lifts as much weight as possible within a 150 cm × 50 cm space. It uses one linear actuator from a supplier catalog and one rigid rod. The actuator's length is the only thing that moves, so the mechanism has a single degree of freedom.
 
