@@ -23,8 +23,9 @@ c) Please see PDF
 Step 2: 
 Please see PDF
 
-This is how I solved the problem from the first and second assignment - refer to full PDF for the solution. 
-[Download my Solution]({{ "/assets/Portfolio-Sketch-2.pdf" | relative_url }}) in PDF format.
+This is how I solved the problem from the first and second assignment:
+
+<iframe src="{{ "/assets/Portfolio-Sketch-2.pdf" | relative_url }}#view=FitH" title="Actuator and bar solution" width="100%" height="800px" style="border: 1px solid #d5d9e0;"></iframe>
 
 
 
